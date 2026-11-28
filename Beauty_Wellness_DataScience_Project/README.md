@@ -81,3 +81,28 @@ python src/recommend.py --product_name "Vitamin C Brightening Serum" --top_n 5
 - Perform EDA on the selected dataset and include actual charts.
 - Compare the content-based recommendations with a simple category-based baseline.
 - Evaluate with Precision@K / Recall@K / NDCG@K only if suitable relevance labels or interaction data exist. Otherwise conduct and document a small human relevance review.
+## Week 2 - Real Dataset Analysis
+
+### Dataset Information
+- Dataset: Sephora Products and Skincare
+- Source: Kaggle
+- Total Records: 8494
+- Total Columns: 27
+- Duplicate Records: 0
+
+### Work Completed
+- Real dataset collection
+- Dataset loading using Pandas
+- Missing values analysis
+- Duplicate records detection
+- Statistical summary
+- Initial exploratory data analysis
+
+### Run Week 2 Analysis
+
+python src/week2_analysis.py
+
+### Next Steps
+- Data cleaning
+- Data visualization
+- Recommendation model improvement
