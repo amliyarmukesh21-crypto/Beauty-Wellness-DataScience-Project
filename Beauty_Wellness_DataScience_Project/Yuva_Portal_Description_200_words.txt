@@ -1,0 +1,9 @@
+This project focuses on developing a Beauty and Wellness Product Recommendation System using Data Science techniques. The main objective is to understand product discovery challenges in the beauty and wellness industry and propose an intelligent recommendation approach.
+
+The project explores how product information such as product names, categories, descriptions, brands, prices and ratings can be used to identify similar products. A small synthetic demonstration dataset is included so that the Python pipeline can be executed and understood. This sample is not real customer or market data; a permitted public dataset must be selected and documented for final research analysis.
+
+The methodology includes data loading, data quality checks, preprocessing, exploratory data analysis, feature extraction and recommendation model development. Python is used with Pandas, NumPy, Matplotlib and Scikit-learn. The recommendation model uses TF-IDF Vectorization to convert product text into numerical features and Cosine Similarity to rank products with similar text profiles.
+
+The project includes scripts for analysing the dataset and generating top-N product recommendations. The analysis script reports dataset shape, missing values, duplicate product IDs, category counts and numeric summaries, and saves charts. The recommendation script accepts a product ID or product name and displays similar products with similarity scores.
+
+The expected outcome is a working prototype that demonstrates content-based product discovery. The system is not designed to diagnose health or skin conditions, prescribe products, or guarantee product effectiveness. Future work includes using a properly licensed public dataset, comparing against a baseline, and evaluating recommendations using suitable relevance data.

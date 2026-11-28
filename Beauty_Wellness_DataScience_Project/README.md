@@ -1,0 +1,83 @@
+# Beauty & Wellness Product Recommendation System
+
+A beginner-friendly Data Science project that recommends similar beauty and wellness catalogue products using **TF-IDF** and **Cosine Similarity**.
+
+## Important dataset note
+`data/beauty_wellness_products_demo.csv` is a small **synthetic demonstration dataset** created for testing the code. It is not real customer data, does not represent a real brand catalogue, and must not be described as an actual market dataset in your internship submission.
+
+For a final research submission, replace or supplement it with a publicly available dataset whose licence and terms permit your intended academic use. Record the dataset title, source URL, licence/terms and access date in your report. Do not scrape websites without permission.
+
+## Project structure
+
+```text
+Beauty_Wellness_DataScience_Project/
+├── data/
+│   └── beauty_wellness_products_demo.csv
+├── outputs/                     # generated charts/recommendations
+├── src/
+│   ├── analyze_data.py
+│   └── recommend.py
+├── requirements.txt
+└── README.md
+```
+
+## What the project does
+1. Loads the product CSV.
+2. Checks missing values, duplicate IDs and category counts.
+3. Creates a combined text profile from product name, category, description and attributes.
+4. Converts text to TF-IDF vectors.
+5. Computes cosine similarity between products.
+6. Prints the top 5 similar products for a selected product.
+7. Saves basic exploratory charts to `outputs/`.
+
+## Algorithms
+- **TF-IDF (Term Frequency–Inverse Document Frequency):** converts product text into numerical feature vectors, giving more weight to terms that are informative within the catalogue.
+- **Cosine Similarity:** measures similarity between two TF-IDF vectors. A higher score means their text profiles are more alike; it does not mean products are equally effective or suitable for a person.
+
+## Setup (Windows)
+Open Command Prompt in this project folder and run:
+
+```bash
+py -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+## Run the project
+
+```bash
+python src/analyze_data.py
+python src/recommend.py --product_id P001 --top_n 5
+```
+
+To search by a product name instead:
+
+```bash
+python src/recommend.py --product_name "Vitamin C Brightening Serum" --top_n 5
+```
+
+## Run on Google Colab
+1. Upload the project ZIP to Google Drive and extract it, or upload the CSV and Python files.
+2. Install packages with `!pip install -r requirements.txt`.
+3. Run `!python src/analyze_data.py`.
+4. Run `!python src/recommend.py --product_id P001 --top_n 5`.
+
+## GitHub upload
+1. Sign in to GitHub and create a **Public** repository named `beauty-wellness-product-recommendation`.
+2. Upload the contents of this project folder (not the ZIP file itself).
+3. Ensure `README.md`, `requirements.txt`, `data/`, and `src/` are visible.
+4. Copy the repository URL, for example `https://github.com/YOUR-USERNAME/beauty-wellness-product-recommendation`.
+5. Paste your actual URL into the Yuva Intern GitHub project URL field.
+
+## Limitations and responsible use
+- The demo dataset is small and synthetic; results are only for demonstrating that the program runs.
+- The model is content-based. It does not learn from actual user purchase history.
+- It does not diagnose skin/hair conditions, prescribe products, or make medical/effectiveness guarantees.
+- Do not add sensitive personal data. Respect dataset licences, privacy and website terms.
+- Do not claim model accuracy or business impact until you have tested on a suitable real dataset and documented the method.
+
+## Suggested next steps for the final internship version
+- Select a real, permitted dataset and document its source.
+- Perform EDA on the selected dataset and include actual charts.
+- Compare the content-based recommendations with a simple category-based baseline.
+- Evaluate with Precision@K / Recall@K / NDCG@K only if suitable relevance labels or interaction data exist. Otherwise conduct and document a small human relevance review.

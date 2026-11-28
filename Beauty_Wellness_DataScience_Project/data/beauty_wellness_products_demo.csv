@@ -1,0 +1,31 @@
+product_id,product_name,category,brand,description,attributes,price_inr,rating
+P001,Hydrating Face Moisturizer,Skincare,GlowCare,Lightweight daily moisturizer with hyaluronic acid and glycerin for hydration,hyaluronic acid; glycerin; fragrance-free,399,4.4
+P002,Vitamin C Brightening Serum,Skincare,PureSkin,Vitamin C facial serum formulated for a brighter-looking complexion,vitamin c; antioxidant; serum,599,4.3
+P003,Gentle Foaming Face Cleanser,Skincare,DermaDaily,Gentle foaming cleanser for everyday facial cleansing,gentle; cleanser; foaming,249,4.2
+P004,Aloe Vera Soothing Gel,Skincare,NatureTouch,Aloe vera gel for lightweight skin moisturising and soothing feel,aloe vera; gel; lightweight,199,4.1
+P005,Niacinamide Face Serum,Skincare,GlowCare,Niacinamide serum for an even-looking skin appearance,niacinamide; serum; skincare,499,4.5
+P006,SPF 50 Sunscreen Lotion,Skincare,SunWise,Broad spectrum SPF 50 sunscreen lotion for daily sun protection,spf 50; sunscreen; lotion,449,4.6
+P007,Daily Face Toner,Skincare,PureSkin,Refreshing facial toner for a simple skincare routine,toner; refreshing; face,299,4.0
+P008,Overnight Repair Cream,Skincare,DermaDaily,Night moisturising cream with ceramides for a soft skin feel,ceramides; night cream; moisturizer,549,4.4
+P009,Coconut Nourishing Shampoo,Haircare,HairRoot,Coconut-based shampoo for cleansing and nourishing hair,coconut; shampoo; hair cleansing,329,4.2
+P010,Argan Hair Conditioner,Haircare,SilkStrand,Conditioner with argan oil for smooth and manageable hair,argan oil; conditioner; smooth,349,4.3
+P011,Anti-Frizz Hair Serum,Haircare,SilkStrand,Leave-in hair serum designed to help manage frizz,hair serum; anti-frizz; leave-in,399,4.1
+P012,Onion Hair Oil,Haircare,HairRoot,Hair oil blend with onion extract for a regular hair care routine,onion extract; hair oil; care,279,4.0
+P013,Daily Gentle Shampoo,Haircare,NatureTouch,Mild daily-use shampoo for regular hair cleansing,mild; shampoo; daily use,259,4.2
+P014,Deep Conditioning Hair Mask,Haircare,SilkStrand,Rich conditioning hair mask for dry-feeling hair,hair mask; conditioning; moisture,499,4.5
+P015,Heat Protection Spray,Haircare,StyleNest,Hair styling spray designed to provide heat protection during styling,heat protection; spray; styling,429,4.3
+P016,Matte Finish Foundation,Makeup,ColorBloom,Liquid foundation with a matte finish and buildable coverage,foundation; makeup; matte,699,4.2
+P017,Velvet Matte Lipstick,Makeup,ColorBloom,Matte lipstick with rich colour payoff,lipstick; matte; colour,399,4.4
+P018,Waterproof Mascara,Makeup,EyeMuse,Water-resistant mascara for defined-looking lashes,mascara; waterproof; eye makeup,349,4.1
+P019,Soft Glow Highlighter,Makeup,ColorBloom,Powder highlighter for a soft luminous makeup finish,highlighter; glow; powder,499,4.3
+P020,Compact Face Powder,Makeup,EyeMuse,Pressed compact powder for a smooth makeup finish,compact; powder; face makeup,299,4.0
+P021,Gentle Body Wash,Personal Care,FreshLeaf,Everyday body wash with a gentle cleansing formula,body wash; cleansing; daily,249,4.2
+P022,Shea Butter Body Lotion,Personal Care,FreshLeaf,Body lotion with shea butter for moisturised-feeling skin,shea butter; body lotion; moisture,379,4.5
+P023,Refreshing Hand Cream,Personal Care,NatureTouch,Hand cream for everyday moisturising and soft-feeling hands,hand cream; moisturising,149,4.1
+P024,Floral Body Mist,Personal Care,AromaLane,Light floral fragrance mist for everyday freshness,body mist; floral; fragrance,299,4.0
+P025,Nourishing Lip Balm,Personal Care,GlowCare,Lip balm with a nourishing feel for daily lip care,lip balm; lip care; moisturising,99,4.4
+P026,Exfoliating Body Scrub,Personal Care,FreshLeaf,Body scrub with exfoliating particles for body care routine,body scrub; exfoliating; body care,329,4.2
+P027,Relaxing Bath Salts,Wellness,CalmLiving,Bath salts for a relaxing bathing routine,bath salts; relaxation; bath,299,4.3
+P028,Aromatic Essential Oil Blend,Wellness,AromaLane,Aromatic oil blend for diffuser use and home ambience,essential oil; aroma; diffuser,499,4.1
+P029,Herbal Foot Cream,Wellness,CalmLiving,Foot cream for everyday foot moisturising and care,foot cream; herbal; moisturising,229,4.0
+P030,Cooling Eye Mask,Wellness,CalmLiving,Reusable cooling eye mask for a refreshing self-care routine,eye mask; cooling; self care,349,4.2
