@@ -161,3 +161,47 @@ Dr. A.P.J. Abdul Kalam UIT, Jhabua, MP
 
 ### Status
 Week 3 - Completed
+
+## Week 4: Exploratory Data Analysis and Feature Engineering
+
+### Objective
+To analyze the preprocessed beauty and wellness dataset, identify patterns, and create useful features for future recommendation models.
+
+### Tasks Completed
+- Statistical and descriptive analysis
+- Product category analysis
+- Price and rating distribution analysis
+- Price versus rating analysis
+- Correlation analysis and heatmap
+- Feature engineering
+- Exporting the final dataset
+
+### Key Findings
+- Total products: 8494
+- Average product price: $51.66
+- Average product rating: 4.20
+- Largest product category: Skincare
+- Reviews and loves count correlation: 0.685
+- Final dataset shape: 8494 rows and 50 columns
+
+### Feature Engineering
+- Popularity score
+- Price category
+- Log transformation of reviews
+- Log transformation of loves count
+
+These features may improve future product recommendations and analytical insights. Model performance improvement is yet to be evaluated.
+
+### Generated Outputs
+- week4_category_analysis.png
+- week4_correlation_heatmap.png
+- week4_price_distribution.png
+- week4_price_vs_rating.png
+- week4_rating_distribution.png
+- week4_feature_engineered.csv
+
+### Python Script
+src/week4_eda.py
+
+### Status
+Week 4 implementation completed successfully.
