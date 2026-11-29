@@ -106,3 +106,58 @@ python src/week2_analysis.py
 - Data cleaning
 - Data visualization
 - Recommendation model improvement
+
+
+## Week 3 - Data Cleaning and Preprocessing
+
+### Objective
+Develop a data cleaning and preprocessing pipeline for the Beauty and Wellness Product Recommendation System.
+
+### Tools and Technologies
+- Python
+- Pandas
+- VS Code
+- GitHub
+
+### Work Completed
+- Raw dataset loading and inspection
+- Missing value handling using median and text replacement
+- Duplicate row checking
+- Data standardization
+- Outlier detection using IQR
+- Min-Max normalization
+- Cleaned dataset generation
+
+### Results
+- Total Products: 8494
+- Original Columns: 27
+- Remaining Duplicate Rows: 0
+- Detected Price Outliers: 845
+- Lower IQR Limit: -24.5
+- Upper IQR Limit: 107.5
+- Normalized Features: 4
+- Normalization Range: 0 to 1
+
+### Data Quality Notes
+Price outliers were flagged instead of deleted.
+Optional missing price values were retained to avoid introducing incorrect information.
+
+### Week 3 Files
+- src/week3_preprocessing.py
+- outputs/cleaned_product_info.csv
+
+### How to Run
+```bash
+python src/week3_preprocessing.py
+```
+
+### Conclusion
+The preprocessing pipeline was successfully executed and the cleaned dataset was generated for further analysis and recommendation system development.
+
+### Developed By
+Mukesh Amaliyar
+
+Dr. A.P.J. Abdul Kalam UIT, Jhabua, MP
+
+### Status
+Week 3 - Completed
