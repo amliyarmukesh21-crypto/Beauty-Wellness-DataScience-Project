@@ -205,3 +205,24 @@ src/week4_eda.py
 
 ### Status
 Week 4 implementation completed successfully.
+## Week 5 - Predictive Modeling
+
+### Models Implemented
+- Linear Regression
+- Decision Tree Regressor
+- Random Forest Regressor
+
+### Tasks Completed
+- Feature selection
+- Train-test split (80:20)
+- Model training and evaluation
+- RMSE, MAE and R2 Score comparison
+- Cross-validation
+- Model performance visualization
+
+### Results
+Random Forest achieved the highest test R2 score of 0.5344.
+Linear Regression achieved the highest mean cross-validation R2 score of 0.4573.
+
+### Status
+Week 5 Predictive Modeling Completed.
